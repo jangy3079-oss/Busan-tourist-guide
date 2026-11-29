@@ -1,0 +1,2801 @@
+{
+ "base": "http://127.0.0.1:8080/api/v1",
+ "repeat": 3,
+ "photos": 30,
+ "at": "2026-11-27T22:33:06+0900",
+ "geo": {
+  "n": 90,
+  "top1": 72,
+  "top3": 75,
+  "confirmed": 48,
+  "confirmedRight": 48,
+  "decisions": {
+   "CANDIDATES": 30,
+   "CONFIRMED": 48,
+   "NOT_FOUND": 12
+  }
+ },
+ "nogeo": {
+  "n": 90,
+  "top1": 63,
+  "top3": 66,
+  "confirmed": 42,
+  "confirmedRight": 42,
+  "decisions": {
+   "CANDIDATES": 33,
+   "CONFIRMED": 42,
+   "NOT_FOUND": 15
+  }
+ },
+ "byLevel": {
+  "보통": {
+   "n": 30,
+   "top1": 21,
+   "top3": 21,
+   "confirmed": 9,
+   "confirmedRight": 9,
+   "decisions": {
+    "CANDIDATES": 12,
+    "CONFIRMED": 9,
+    "NOT_FOUND": 9
+   }
+  },
+  "쉬움": {
+   "n": 39,
+   "top1": 36,
+   "top3": 39,
+   "confirmed": 30,
+   "confirmedRight": 30,
+   "decisions": {
+    "CANDIDATES": 9,
+    "CONFIRMED": 30
+   }
+  },
+  "어려움": {
+   "n": 21,
+   "top1": 15,
+   "top3": 15,
+   "confirmed": 9,
+   "confirmedRight": 9,
+   "decisions": {
+    "CANDIDATES": 9,
+    "CONFIRMED": 9,
+    "NOT_FOUND": 3
+   }
+  }
+ },
+ "notInDb": {
+  "n": 0,
+  "notFound": 0
+ },
+ "matchSec": {
+  "n": 180,
+  "p90": 4.473916053771973,
+  "within5": 168
+ },
+ "narrationSec": {
+  "n": 90,
+  "p90": 2.703887939453125,
+  "within10": 90
+ },
+ "runs": [
+  {
+   "rep": 0,
+   "file": "018_2786779.jpg",
+   "level": "쉬움",
+   "answer": "2786779",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2786779"
+   ],
+   "score": [
+    0.9
+   ],
+   "sec": 3.95
+  },
+  {
+   "rep": 0,
+   "file": "018_2786779.jpg",
+   "level": "쉬움",
+   "answer": "2786779",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2786779"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 4.232
+  },
+  {
+   "rep": 0,
+   "file": "026_2859073.jpg",
+   "level": "쉬움",
+   "answer": "2859073",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2859073"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 2.813
+  },
+  {
+   "rep": 0,
+   "file": "026_2859073.jpg",
+   "level": "쉬움",
+   "answer": "2859073",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2859073"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 2.711
+  },
+  {
+   "rep": 0,
+   "file": "029_2860755.jpg",
+   "level": "쉬움",
+   "answer": "2860755",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2860755"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 3.51
+  },
+  {
+   "rep": 0,
+   "file": "029_2860755.jpg",
+   "level": "쉬움",
+   "answer": "2860755",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2860755"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 3.444
+  },
+  {
+   "rep": 0,
+   "file": "036_2861178.jpg",
+   "level": "쉬움",
+   "answer": "2861178",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1805861",
+    "2760773",
+    "2793181"
+   ],
+   "score": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "sec": 2.306
+  },
+  {
+   "rep": 0,
+   "file": "036_2861178.jpg",
+   "level": "쉬움",
+   "answer": "2861178",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2793181",
+    "2861178",
+    "851989"
+   ],
+   "score": [
+    0.9186666666666667,
+    0.9160000000000001,
+    0.8889333333333335
+   ],
+   "sec": 1.994
+  },
+  {
+   "rep": 0,
+   "file": "051_2869572.jpg",
+   "level": "쉬움",
+   "answer": "2869572",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869572"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 4.24
+  },
+  {
+   "rep": 0,
+   "file": "051_2869572.jpg",
+   "level": "쉬움",
+   "answer": "2869572",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869572"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 4.339
+  },
+  {
+   "rep": 0,
+   "file": "055_2875727.jpg",
+   "level": "쉬움",
+   "answer": "2875727",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2875727"
+   ],
+   "score": [
+    0.7904761904761906
+   ],
+   "sec": 3.618
+  },
+  {
+   "rep": 0,
+   "file": "055_2875727.jpg",
+   "level": "쉬움",
+   "answer": "2875727",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2875727"
+   ],
+   "score": [
+    0.8283809523809524
+   ],
+   "sec": 3.184
+  },
+  {
+   "rep": 0,
+   "file": "056_2875744.jpg",
+   "level": "쉬움",
+   "answer": "2875744",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875744"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 2.873
+  },
+  {
+   "rep": 0,
+   "file": "056_2875744.jpg",
+   "level": "쉬움",
+   "answer": "2875744",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875744"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 2.754
+  },
+  {
+   "rep": 0,
+   "file": "066_2904908.jpg",
+   "level": "쉬움",
+   "answer": "2904908",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2904908"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 3.051
+  },
+  {
+   "rep": 0,
+   "file": "066_2904908.jpg",
+   "level": "쉬움",
+   "answer": "2904908",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2904908"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 3.269
+  },
+  {
+   "rep": 0,
+   "file": "069_3014718.jpg",
+   "level": "쉬움",
+   "answer": "3014718",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "3014718",
+    "126108",
+    "4011277"
+   ],
+   "score": [
+    0.9181286549707602,
+    0.9,
+    0.9
+   ],
+   "sec": 4.776
+  },
+  {
+   "rep": 0,
+   "file": "069_3014718.jpg",
+   "level": "쉬움",
+   "answer": "3014718",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "3014718"
+   ],
+   "score": [
+    0.9305029239766083
+   ],
+   "sec": 4.387
+  },
+  {
+   "rep": 0,
+   "file": "078_4095461.jpg",
+   "level": "쉬움",
+   "answer": "4095461",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "4095461"
+   ],
+   "score": [
+    0.7136363636363636
+   ],
+   "sec": 3.727
+  },
+  {
+   "rep": 0,
+   "file": "078_4095461.jpg",
+   "level": "쉬움",
+   "answer": "4095461",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "4095461",
+    "135827"
+   ],
+   "score": [
+    0.766909090909091,
+    0.5069333333333333
+   ],
+   "sec": 3.724
+  },
+  {
+   "rep": 0,
+   "file": "089_2782747.jpg",
+   "level": "쉬움",
+   "answer": "2782747",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2782747"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 3.741
+  },
+  {
+   "rep": 0,
+   "file": "089_2782747.jpg",
+   "level": "쉬움",
+   "answer": "2782747",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2782747"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 3.66
+  },
+  {
+   "rep": 0,
+   "file": "090_2869279.jpg",
+   "level": "쉬움",
+   "answer": "2869279",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869279"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 4.474
+  },
+  {
+   "rep": 0,
+   "file": "090_2869279.jpg",
+   "level": "쉬움",
+   "answer": "2869279",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869279"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 4.143
+  },
+  {
+   "rep": 0,
+   "file": "092_2875886.jpg",
+   "level": "쉬움",
+   "answer": "2875886",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1303784",
+    "2869279",
+    "2875862"
+   ],
+   "score": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "sec": 3.933
+  },
+  {
+   "rep": 0,
+   "file": "092_2875886.jpg",
+   "level": "쉬움",
+   "answer": "2875886",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875886"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 3.342
+  },
+  {
+   "rep": 0,
+   "file": "005_1805861.jpg",
+   "level": "보통",
+   "answer": "1805861",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1805861",
+    "1608812",
+    "2760773"
+   ],
+   "score": [
+    0.9133986928104575,
+    0.9,
+    0.9
+   ],
+   "sec": 5.435
+  },
+  {
+   "rep": 0,
+   "file": "005_1805861.jpg",
+   "level": "보통",
+   "answer": "1805861",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1805861",
+    "1608812"
+   ],
+   "score": [
+    0.926718954248366,
+    0.8542666666666667
+   ],
+   "sec": 5.378
+  },
+  {
+   "rep": 0,
+   "file": "009_2760773.jpg",
+   "level": "보통",
+   "answer": "2760773",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1805861",
+    "2760773",
+    "2793181"
+   ],
+   "score": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "sec": 2.899
+  },
+  {
+   "rep": 0,
+   "file": "009_2760773.jpg",
+   "level": "보통",
+   "answer": "2760773",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2760773",
+    "2793181",
+    "2858936"
+   ],
+   "score": [
+    0.9160000000000001,
+    0.8894666666666667,
+    0.6254131907308378
+   ],
+   "sec": 3.364
+  },
+  {
+   "rep": 0,
+   "file": "035_2860851.jpg",
+   "level": "보통",
+   "answer": "2860851",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.842
+  },
+  {
+   "rep": 0,
+   "file": "035_2860851.jpg",
+   "level": "보통",
+   "answer": "2860851",
+   "mode": "geo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.575
+  },
+  {
+   "rep": 0,
+   "file": "043_2868655.jpg",
+   "level": "보통",
+   "answer": "2868655",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 3.147
+  },
+  {
+   "rep": 0,
+   "file": "043_2868655.jpg",
+   "level": "보통",
+   "answer": "2868655",
+   "mode": "geo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 3.623
+  },
+  {
+   "rep": 0,
+   "file": "045_2868850.jpg",
+   "level": "보통",
+   "answer": "2868850",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.869
+  },
+  {
+   "rep": 0,
+   "file": "045_2868850.jpg",
+   "level": "보통",
+   "answer": "2868850",
+   "mode": "geo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.802
+  },
+  {
+   "rep": 0,
+   "file": "048_2868961.jpg",
+   "level": "보통",
+   "answer": "2868961",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2868961"
+   ],
+   "score": [
+    0.6254658385093168
+   ],
+   "sec": 2.761
+  },
+  {
+   "rep": 0,
+   "file": "048_2868961.jpg",
+   "level": "보통",
+   "answer": "2868961",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2868961"
+   ],
+   "score": [
+    0.6963726708074536
+   ],
+   "sec": 2.391
+  },
+  {
+   "rep": 0,
+   "file": "050_2869343.jpg",
+   "level": "보통",
+   "answer": "2869343",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869343"
+   ],
+   "score": [
+    0.8983822042467139
+   ],
+   "sec": 3.662
+  },
+  {
+   "rep": 0,
+   "file": "050_2869343.jpg",
+   "level": "보통",
+   "answer": "2869343",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869343"
+   ],
+   "score": [
+    0.9147057633973712
+   ],
+   "sec": 3.808
+  },
+  {
+   "rep": 0,
+   "file": "058_2875783.jpg",
+   "level": "보통",
+   "answer": "2875783",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875783"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 3.744
+  },
+  {
+   "rep": 0,
+   "file": "058_2875783.jpg",
+   "level": "보통",
+   "answer": "2875783",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875783"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 3.166
+  },
+  {
+   "rep": 0,
+   "file": "059_2875819.jpg",
+   "level": "보통",
+   "answer": "2875819",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875819"
+   ],
+   "score": [
+    0.9
+   ],
+   "sec": 3.918
+  },
+  {
+   "rep": 0,
+   "file": "059_2875819.jpg",
+   "level": "보통",
+   "answer": "2875819",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875819"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 3.931
+  },
+  {
+   "rep": 0,
+   "file": "093_3336600.jpg",
+   "level": "보통",
+   "answer": "3336600",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "3336600"
+   ],
+   "score": [
+    0.7320574162679425
+   ],
+   "sec": 3.281
+  },
+  {
+   "rep": 0,
+   "file": "093_3336600.jpg",
+   "level": "보통",
+   "answer": "3336600",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "3336600"
+   ],
+   "score": [
+    0.7816459330143541
+   ],
+   "sec": 3.004
+  },
+  {
+   "rep": 0,
+   "file": "060_2891789.jpg",
+   "level": "어려움",
+   "answer": "2891789",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2891789"
+   ],
+   "score": [
+    0.9
+   ],
+   "sec": 3.238
+  },
+  {
+   "rep": 0,
+   "file": "060_2891789.jpg",
+   "level": "어려움",
+   "answer": "2891789",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2891789"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 3.189
+  },
+  {
+   "rep": 0,
+   "file": "061_2891814.jpg",
+   "level": "어려움",
+   "answer": "2891814",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.694
+  },
+  {
+   "rep": 0,
+   "file": "061_2891814.jpg",
+   "level": "어려움",
+   "answer": "2891814",
+   "mode": "geo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 3.101
+  },
+  {
+   "rep": 0,
+   "file": "002_134204.jpg",
+   "level": "어려움",
+   "answer": "134204",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "134204"
+   ],
+   "score": [
+    0.9
+   ],
+   "sec": 3.698
+  },
+  {
+   "rep": 0,
+   "file": "002_134204.jpg",
+   "level": "어려움",
+   "answer": "134204",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "134204"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 3.555
+  },
+  {
+   "rep": 0,
+   "file": "003_134989.jpg",
+   "level": "어려움",
+   "answer": "134989",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 3.115
+  },
+  {
+   "rep": 0,
+   "file": "003_134989.jpg",
+   "level": "어려움",
+   "answer": "134989",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "134989"
+   ],
+   "score": [
+    0.6360000000000001
+   ],
+   "sec": 3.141
+  },
+  {
+   "rep": 0,
+   "file": "083_850991.jpg",
+   "level": "어려움",
+   "answer": "850991",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "850991"
+   ],
+   "score": [
+    0.6335403726708074
+   ],
+   "sec": 2.658
+  },
+  {
+   "rep": 0,
+   "file": "083_850991.jpg",
+   "level": "어려움",
+   "answer": "850991",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "850991",
+    "134989"
+   ],
+   "score": [
+    0.7028322981366459,
+    0.5388571428571429
+   ],
+   "sec": 2.866
+  },
+  {
+   "rep": 0,
+   "file": "087_132493.jpg",
+   "level": "어려움",
+   "answer": "132493",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "132493"
+   ],
+   "score": [
+    0.922962962962963
+   ],
+   "sec": 4.004
+  },
+  {
+   "rep": 0,
+   "file": "087_132493.jpg",
+   "level": "어려움",
+   "answer": "132493",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "132493"
+   ],
+   "score": [
+    0.9343703703703705
+   ],
+   "sec": 3.746
+  },
+  {
+   "rep": 0,
+   "file": "091_2875862.jpg",
+   "level": "어려움",
+   "answer": "2875862",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2350092",
+    "4149257",
+    "2891826"
+   ],
+   "score": [
+    0.9,
+    0.9,
+    0.6636363636363636
+   ],
+   "sec": 5.531
+  },
+  {
+   "rep": 0,
+   "file": "091_2875862.jpg",
+   "level": "어려움",
+   "answer": "2875862",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2350092",
+    "4149257",
+    "2891826"
+   ],
+   "score": [
+    0.7200000000000001,
+    0.7200000000000001,
+    0.5309090909090909
+   ],
+   "sec": 5.342
+  },
+  {
+   "rep": 1,
+   "file": "018_2786779.jpg",
+   "level": "쉬움",
+   "answer": "2786779",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2786779"
+   ],
+   "score": [
+    0.9
+   ],
+   "sec": 4.41
+  },
+  {
+   "rep": 1,
+   "file": "018_2786779.jpg",
+   "level": "쉬움",
+   "answer": "2786779",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2786779"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 5.005
+  },
+  {
+   "rep": 1,
+   "file": "026_2859073.jpg",
+   "level": "쉬움",
+   "answer": "2859073",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2859073"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 2.867
+  },
+  {
+   "rep": 1,
+   "file": "026_2859073.jpg",
+   "level": "쉬움",
+   "answer": "2859073",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2859073"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 2.971
+  },
+  {
+   "rep": 1,
+   "file": "029_2860755.jpg",
+   "level": "쉬움",
+   "answer": "2860755",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2860755"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 3.745
+  },
+  {
+   "rep": 1,
+   "file": "029_2860755.jpg",
+   "level": "쉬움",
+   "answer": "2860755",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2860755"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 3.725
+  },
+  {
+   "rep": 1,
+   "file": "036_2861178.jpg",
+   "level": "쉬움",
+   "answer": "2861178",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1805861",
+    "2760773",
+    "2793181"
+   ],
+   "score": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "sec": 1.91
+  },
+  {
+   "rep": 1,
+   "file": "036_2861178.jpg",
+   "level": "쉬움",
+   "answer": "2861178",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2793181",
+    "2861178",
+    "851989"
+   ],
+   "score": [
+    0.9186666666666667,
+    0.9160000000000001,
+    0.8889333333333335
+   ],
+   "sec": 1.714
+  },
+  {
+   "rep": 1,
+   "file": "051_2869572.jpg",
+   "level": "쉬움",
+   "answer": "2869572",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869572"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 4.445
+  },
+  {
+   "rep": 1,
+   "file": "051_2869572.jpg",
+   "level": "쉬움",
+   "answer": "2869572",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869572"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 4.328
+  },
+  {
+   "rep": 1,
+   "file": "055_2875727.jpg",
+   "level": "쉬움",
+   "answer": "2875727",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2875727"
+   ],
+   "score": [
+    0.7904761904761906
+   ],
+   "sec": 3.973
+  },
+  {
+   "rep": 1,
+   "file": "055_2875727.jpg",
+   "level": "쉬움",
+   "answer": "2875727",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2875727"
+   ],
+   "score": [
+    0.8283809523809524
+   ],
+   "sec": 3.219
+  },
+  {
+   "rep": 1,
+   "file": "056_2875744.jpg",
+   "level": "쉬움",
+   "answer": "2875744",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875744"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 3.053
+  },
+  {
+   "rep": 1,
+   "file": "056_2875744.jpg",
+   "level": "쉬움",
+   "answer": "2875744",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875744"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 2.866
+  },
+  {
+   "rep": 1,
+   "file": "066_2904908.jpg",
+   "level": "쉬움",
+   "answer": "2904908",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2904908"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 3.025
+  },
+  {
+   "rep": 1,
+   "file": "066_2904908.jpg",
+   "level": "쉬움",
+   "answer": "2904908",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2904908"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 2.959
+  },
+  {
+   "rep": 1,
+   "file": "069_3014718.jpg",
+   "level": "쉬움",
+   "answer": "3014718",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "3014718",
+    "126108",
+    "4011277"
+   ],
+   "score": [
+    0.9181286549707602,
+    0.9,
+    0.9
+   ],
+   "sec": 4.676
+  },
+  {
+   "rep": 1,
+   "file": "069_3014718.jpg",
+   "level": "쉬움",
+   "answer": "3014718",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "3014718"
+   ],
+   "score": [
+    0.9305029239766083
+   ],
+   "sec": 4.2
+  },
+  {
+   "rep": 1,
+   "file": "078_4095461.jpg",
+   "level": "쉬움",
+   "answer": "4095461",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "4095461"
+   ],
+   "score": [
+    0.7136363636363636
+   ],
+   "sec": 3.743
+  },
+  {
+   "rep": 1,
+   "file": "078_4095461.jpg",
+   "level": "쉬움",
+   "answer": "4095461",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "4095461",
+    "135827"
+   ],
+   "score": [
+    0.766909090909091,
+    0.5069333333333333
+   ],
+   "sec": 4.089
+  },
+  {
+   "rep": 1,
+   "file": "089_2782747.jpg",
+   "level": "쉬움",
+   "answer": "2782747",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2782747"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 3.742
+  },
+  {
+   "rep": 1,
+   "file": "089_2782747.jpg",
+   "level": "쉬움",
+   "answer": "2782747",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2782747"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 4.323
+  },
+  {
+   "rep": 1,
+   "file": "090_2869279.jpg",
+   "level": "쉬움",
+   "answer": "2869279",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869279"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 4.402
+  },
+  {
+   "rep": 1,
+   "file": "090_2869279.jpg",
+   "level": "쉬움",
+   "answer": "2869279",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869279"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 4.265
+  },
+  {
+   "rep": 1,
+   "file": "092_2875886.jpg",
+   "level": "쉬움",
+   "answer": "2875886",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1303784",
+    "2869279",
+    "2875862"
+   ],
+   "score": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "sec": 3.797
+  },
+  {
+   "rep": 1,
+   "file": "092_2875886.jpg",
+   "level": "쉬움",
+   "answer": "2875886",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875886"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 3.755
+  },
+  {
+   "rep": 1,
+   "file": "005_1805861.jpg",
+   "level": "보통",
+   "answer": "1805861",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1805861",
+    "1608812",
+    "2760773"
+   ],
+   "score": [
+    0.9133986928104575,
+    0.9,
+    0.9
+   ],
+   "sec": 5.622
+  },
+  {
+   "rep": 1,
+   "file": "005_1805861.jpg",
+   "level": "보통",
+   "answer": "1805861",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1805861",
+    "1608812"
+   ],
+   "score": [
+    0.926718954248366,
+    0.8542666666666667
+   ],
+   "sec": 4.9
+  },
+  {
+   "rep": 1,
+   "file": "009_2760773.jpg",
+   "level": "보통",
+   "answer": "2760773",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1805861",
+    "2760773",
+    "2793181"
+   ],
+   "score": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "sec": 2.704
+  },
+  {
+   "rep": 1,
+   "file": "009_2760773.jpg",
+   "level": "보통",
+   "answer": "2760773",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2760773",
+    "2793181",
+    "2858936"
+   ],
+   "score": [
+    0.9160000000000001,
+    0.8894666666666667,
+    0.6254131907308378
+   ],
+   "sec": 2.729
+  },
+  {
+   "rep": 1,
+   "file": "035_2860851.jpg",
+   "level": "보통",
+   "answer": "2860851",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.601
+  },
+  {
+   "rep": 1,
+   "file": "035_2860851.jpg",
+   "level": "보통",
+   "answer": "2860851",
+   "mode": "geo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.707
+  },
+  {
+   "rep": 1,
+   "file": "043_2868655.jpg",
+   "level": "보통",
+   "answer": "2868655",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 3.142
+  },
+  {
+   "rep": 1,
+   "file": "043_2868655.jpg",
+   "level": "보통",
+   "answer": "2868655",
+   "mode": "geo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.991
+  },
+  {
+   "rep": 1,
+   "file": "045_2868850.jpg",
+   "level": "보통",
+   "answer": "2868850",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.883
+  },
+  {
+   "rep": 1,
+   "file": "045_2868850.jpg",
+   "level": "보통",
+   "answer": "2868850",
+   "mode": "geo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 3.188
+  },
+  {
+   "rep": 1,
+   "file": "048_2868961.jpg",
+   "level": "보통",
+   "answer": "2868961",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2868961"
+   ],
+   "score": [
+    0.6254658385093168
+   ],
+   "sec": 2.246
+  },
+  {
+   "rep": 1,
+   "file": "048_2868961.jpg",
+   "level": "보통",
+   "answer": "2868961",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2868961"
+   ],
+   "score": [
+    0.6963726708074536
+   ],
+   "sec": 3.417
+  },
+  {
+   "rep": 1,
+   "file": "050_2869343.jpg",
+   "level": "보통",
+   "answer": "2869343",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869343"
+   ],
+   "score": [
+    0.8983822042467139
+   ],
+   "sec": 4.196
+  },
+  {
+   "rep": 1,
+   "file": "050_2869343.jpg",
+   "level": "보통",
+   "answer": "2869343",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869343"
+   ],
+   "score": [
+    0.9147057633973712
+   ],
+   "sec": 3.727
+  },
+  {
+   "rep": 1,
+   "file": "058_2875783.jpg",
+   "level": "보통",
+   "answer": "2875783",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875783"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 3.176
+  },
+  {
+   "rep": 1,
+   "file": "058_2875783.jpg",
+   "level": "보통",
+   "answer": "2875783",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875783"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 3.098
+  },
+  {
+   "rep": 1,
+   "file": "059_2875819.jpg",
+   "level": "보통",
+   "answer": "2875819",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875819"
+   ],
+   "score": [
+    0.9
+   ],
+   "sec": 3.805
+  },
+  {
+   "rep": 1,
+   "file": "059_2875819.jpg",
+   "level": "보통",
+   "answer": "2875819",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875819"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 3.755
+  },
+  {
+   "rep": 1,
+   "file": "093_3336600.jpg",
+   "level": "보통",
+   "answer": "3336600",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "3336600"
+   ],
+   "score": [
+    0.7320574162679425
+   ],
+   "sec": 3.026
+  },
+  {
+   "rep": 1,
+   "file": "093_3336600.jpg",
+   "level": "보통",
+   "answer": "3336600",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "3336600"
+   ],
+   "score": [
+    0.7816459330143541
+   ],
+   "sec": 2.942
+  },
+  {
+   "rep": 1,
+   "file": "060_2891789.jpg",
+   "level": "어려움",
+   "answer": "2891789",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2891789"
+   ],
+   "score": [
+    0.9
+   ],
+   "sec": 3.179
+  },
+  {
+   "rep": 1,
+   "file": "060_2891789.jpg",
+   "level": "어려움",
+   "answer": "2891789",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2891789"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 3.023
+  },
+  {
+   "rep": 1,
+   "file": "061_2891814.jpg",
+   "level": "어려움",
+   "answer": "2891814",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.462
+  },
+  {
+   "rep": 1,
+   "file": "061_2891814.jpg",
+   "level": "어려움",
+   "answer": "2891814",
+   "mode": "geo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.818
+  },
+  {
+   "rep": 1,
+   "file": "002_134204.jpg",
+   "level": "어려움",
+   "answer": "134204",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "134204"
+   ],
+   "score": [
+    0.9
+   ],
+   "sec": 3.418
+  },
+  {
+   "rep": 1,
+   "file": "002_134204.jpg",
+   "level": "어려움",
+   "answer": "134204",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "134204"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 3.375
+  },
+  {
+   "rep": 1,
+   "file": "003_134989.jpg",
+   "level": "어려움",
+   "answer": "134989",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.918
+  },
+  {
+   "rep": 1,
+   "file": "003_134989.jpg",
+   "level": "어려움",
+   "answer": "134989",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "134989"
+   ],
+   "score": [
+    0.6360000000000001
+   ],
+   "sec": 3.041
+  },
+  {
+   "rep": 1,
+   "file": "083_850991.jpg",
+   "level": "어려움",
+   "answer": "850991",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "850991"
+   ],
+   "score": [
+    0.6335403726708074
+   ],
+   "sec": 2.638
+  },
+  {
+   "rep": 1,
+   "file": "083_850991.jpg",
+   "level": "어려움",
+   "answer": "850991",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "850991",
+    "134989"
+   ],
+   "score": [
+    0.7028322981366459,
+    0.5388571428571429
+   ],
+   "sec": 2.945
+  },
+  {
+   "rep": 1,
+   "file": "087_132493.jpg",
+   "level": "어려움",
+   "answer": "132493",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "132493"
+   ],
+   "score": [
+    0.922962962962963
+   ],
+   "sec": 3.775
+  },
+  {
+   "rep": 1,
+   "file": "087_132493.jpg",
+   "level": "어려움",
+   "answer": "132493",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "132493"
+   ],
+   "score": [
+    0.9343703703703705
+   ],
+   "sec": 3.817
+  },
+  {
+   "rep": 1,
+   "file": "091_2875862.jpg",
+   "level": "어려움",
+   "answer": "2875862",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2350092",
+    "4149257",
+    "2891826"
+   ],
+   "score": [
+    0.9,
+    0.9,
+    0.6636363636363636
+   ],
+   "sec": 5.262
+  },
+  {
+   "rep": 1,
+   "file": "091_2875862.jpg",
+   "level": "어려움",
+   "answer": "2875862",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2350092",
+    "4149257",
+    "2891826"
+   ],
+   "score": [
+    0.7200000000000001,
+    0.7200000000000001,
+    0.5309090909090909
+   ],
+   "sec": 5.096
+  },
+  {
+   "rep": 2,
+   "file": "018_2786779.jpg",
+   "level": "쉬움",
+   "answer": "2786779",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2786779"
+   ],
+   "score": [
+    0.9
+   ],
+   "sec": 3.943
+  },
+  {
+   "rep": 2,
+   "file": "018_2786779.jpg",
+   "level": "쉬움",
+   "answer": "2786779",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2786779"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 4.182
+  },
+  {
+   "rep": 2,
+   "file": "026_2859073.jpg",
+   "level": "쉬움",
+   "answer": "2859073",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2859073"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 3.067
+  },
+  {
+   "rep": 2,
+   "file": "026_2859073.jpg",
+   "level": "쉬움",
+   "answer": "2859073",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2859073"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 2.867
+  },
+  {
+   "rep": 2,
+   "file": "029_2860755.jpg",
+   "level": "쉬움",
+   "answer": "2860755",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2860755"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 3.565
+  },
+  {
+   "rep": 2,
+   "file": "029_2860755.jpg",
+   "level": "쉬움",
+   "answer": "2860755",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2860755"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 3.571
+  },
+  {
+   "rep": 2,
+   "file": "036_2861178.jpg",
+   "level": "쉬움",
+   "answer": "2861178",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1805861",
+    "2760773",
+    "2793181"
+   ],
+   "score": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "sec": 1.818
+  },
+  {
+   "rep": 2,
+   "file": "036_2861178.jpg",
+   "level": "쉬움",
+   "answer": "2861178",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2793181",
+    "2861178",
+    "851989"
+   ],
+   "score": [
+    0.9186666666666667,
+    0.9160000000000001,
+    0.8889333333333335
+   ],
+   "sec": 1.637
+  },
+  {
+   "rep": 2,
+   "file": "051_2869572.jpg",
+   "level": "쉬움",
+   "answer": "2869572",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869572"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 4.391
+  },
+  {
+   "rep": 2,
+   "file": "051_2869572.jpg",
+   "level": "쉬움",
+   "answer": "2869572",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869572"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 4.51
+  },
+  {
+   "rep": 2,
+   "file": "055_2875727.jpg",
+   "level": "쉬움",
+   "answer": "2875727",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2875727"
+   ],
+   "score": [
+    0.7904761904761906
+   ],
+   "sec": 3.105
+  },
+  {
+   "rep": 2,
+   "file": "055_2875727.jpg",
+   "level": "쉬움",
+   "answer": "2875727",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2875727"
+   ],
+   "score": [
+    0.8283809523809524
+   ],
+   "sec": 3.375
+  },
+  {
+   "rep": 2,
+   "file": "056_2875744.jpg",
+   "level": "쉬움",
+   "answer": "2875744",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875744"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 2.892
+  },
+  {
+   "rep": 2,
+   "file": "056_2875744.jpg",
+   "level": "쉬움",
+   "answer": "2875744",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875744"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 2.709
+  },
+  {
+   "rep": 2,
+   "file": "066_2904908.jpg",
+   "level": "쉬움",
+   "answer": "2904908",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2904908"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 2.91
+  },
+  {
+   "rep": 2,
+   "file": "066_2904908.jpg",
+   "level": "쉬움",
+   "answer": "2904908",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2904908"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 2.898
+  },
+  {
+   "rep": 2,
+   "file": "069_3014718.jpg",
+   "level": "쉬움",
+   "answer": "3014718",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "3014718",
+    "126108",
+    "4011277"
+   ],
+   "score": [
+    0.9181286549707602,
+    0.9,
+    0.9
+   ],
+   "sec": 5.043
+  },
+  {
+   "rep": 2,
+   "file": "069_3014718.jpg",
+   "level": "쉬움",
+   "answer": "3014718",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "3014718"
+   ],
+   "score": [
+    0.9305029239766083
+   ],
+   "sec": 4.577
+  },
+  {
+   "rep": 2,
+   "file": "078_4095461.jpg",
+   "level": "쉬움",
+   "answer": "4095461",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "4095461"
+   ],
+   "score": [
+    0.7136363636363636
+   ],
+   "sec": 3.745
+  },
+  {
+   "rep": 2,
+   "file": "078_4095461.jpg",
+   "level": "쉬움",
+   "answer": "4095461",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "4095461",
+    "135827"
+   ],
+   "score": [
+    0.766909090909091,
+    0.5069333333333333
+   ],
+   "sec": 4.056
+  },
+  {
+   "rep": 2,
+   "file": "089_2782747.jpg",
+   "level": "쉬움",
+   "answer": "2782747",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2782747"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 3.626
+  },
+  {
+   "rep": 2,
+   "file": "089_2782747.jpg",
+   "level": "쉬움",
+   "answer": "2782747",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2782747"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 3.531
+  },
+  {
+   "rep": 2,
+   "file": "090_2869279.jpg",
+   "level": "쉬움",
+   "answer": "2869279",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869279"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 4.063
+  },
+  {
+   "rep": 2,
+   "file": "090_2869279.jpg",
+   "level": "쉬움",
+   "answer": "2869279",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869279"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 4.216
+  },
+  {
+   "rep": 2,
+   "file": "092_2875886.jpg",
+   "level": "쉬움",
+   "answer": "2875886",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1303784",
+    "2869279",
+    "2875862"
+   ],
+   "score": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "sec": 3.657
+  },
+  {
+   "rep": 2,
+   "file": "092_2875886.jpg",
+   "level": "쉬움",
+   "answer": "2875886",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875886"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 3.075
+  },
+  {
+   "rep": 2,
+   "file": "005_1805861.jpg",
+   "level": "보통",
+   "answer": "1805861",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1805861",
+    "1608812",
+    "2760773"
+   ],
+   "score": [
+    0.9133986928104575,
+    0.9,
+    0.9
+   ],
+   "sec": 5.118
+  },
+  {
+   "rep": 2,
+   "file": "005_1805861.jpg",
+   "level": "보통",
+   "answer": "1805861",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1805861",
+    "1608812"
+   ],
+   "score": [
+    0.926718954248366,
+    0.8542666666666667
+   ],
+   "sec": 4.735
+  },
+  {
+   "rep": 2,
+   "file": "009_2760773.jpg",
+   "level": "보통",
+   "answer": "2760773",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "1805861",
+    "2760773",
+    "2793181"
+   ],
+   "score": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "sec": 2.713
+  },
+  {
+   "rep": 2,
+   "file": "009_2760773.jpg",
+   "level": "보통",
+   "answer": "2760773",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2760773",
+    "2793181",
+    "2858936"
+   ],
+   "score": [
+    0.9160000000000001,
+    0.8894666666666667,
+    0.6254131907308378
+   ],
+   "sec": 2.716
+  },
+  {
+   "rep": 2,
+   "file": "035_2860851.jpg",
+   "level": "보통",
+   "answer": "2860851",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.424
+  },
+  {
+   "rep": 2,
+   "file": "035_2860851.jpg",
+   "level": "보통",
+   "answer": "2860851",
+   "mode": "geo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.382
+  },
+  {
+   "rep": 2,
+   "file": "043_2868655.jpg",
+   "level": "보통",
+   "answer": "2868655",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.994
+  },
+  {
+   "rep": 2,
+   "file": "043_2868655.jpg",
+   "level": "보통",
+   "answer": "2868655",
+   "mode": "geo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.964
+  },
+  {
+   "rep": 2,
+   "file": "045_2868850.jpg",
+   "level": "보통",
+   "answer": "2868850",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.739
+  },
+  {
+   "rep": 2,
+   "file": "045_2868850.jpg",
+   "level": "보통",
+   "answer": "2868850",
+   "mode": "geo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.761
+  },
+  {
+   "rep": 2,
+   "file": "048_2868961.jpg",
+   "level": "보통",
+   "answer": "2868961",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2868961"
+   ],
+   "score": [
+    0.6254658385093168
+   ],
+   "sec": 2.176
+  },
+  {
+   "rep": 2,
+   "file": "048_2868961.jpg",
+   "level": "보통",
+   "answer": "2868961",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2868961"
+   ],
+   "score": [
+    0.6963726708074536
+   ],
+   "sec": 2.342
+  },
+  {
+   "rep": 2,
+   "file": "050_2869343.jpg",
+   "level": "보통",
+   "answer": "2869343",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869343"
+   ],
+   "score": [
+    0.8983822042467139
+   ],
+   "sec": 3.72
+  },
+  {
+   "rep": 2,
+   "file": "050_2869343.jpg",
+   "level": "보통",
+   "answer": "2869343",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2869343"
+   ],
+   "score": [
+    0.9147057633973712
+   ],
+   "sec": 3.663
+  },
+  {
+   "rep": 2,
+   "file": "058_2875783.jpg",
+   "level": "보통",
+   "answer": "2875783",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875783"
+   ],
+   "score": [
+    1.0
+   ],
+   "sec": 3.145
+  },
+  {
+   "rep": 2,
+   "file": "058_2875783.jpg",
+   "level": "보통",
+   "answer": "2875783",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875783"
+   ],
+   "score": [
+    0.996
+   ],
+   "sec": 3.032
+  },
+  {
+   "rep": 2,
+   "file": "059_2875819.jpg",
+   "level": "보통",
+   "answer": "2875819",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875819"
+   ],
+   "score": [
+    0.9
+   ],
+   "sec": 4.207
+  },
+  {
+   "rep": 2,
+   "file": "059_2875819.jpg",
+   "level": "보통",
+   "answer": "2875819",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2875819"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 3.933
+  },
+  {
+   "rep": 2,
+   "file": "093_3336600.jpg",
+   "level": "보통",
+   "answer": "3336600",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "3336600"
+   ],
+   "score": [
+    0.7320574162679425
+   ],
+   "sec": 3.229
+  },
+  {
+   "rep": 2,
+   "file": "093_3336600.jpg",
+   "level": "보통",
+   "answer": "3336600",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "3336600"
+   ],
+   "score": [
+    0.7816459330143541
+   ],
+   "sec": 3.231
+  },
+  {
+   "rep": 2,
+   "file": "060_2891789.jpg",
+   "level": "어려움",
+   "answer": "2891789",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2891789"
+   ],
+   "score": [
+    0.9
+   ],
+   "sec": 3.123
+  },
+  {
+   "rep": 2,
+   "file": "060_2891789.jpg",
+   "level": "어려움",
+   "answer": "2891789",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "2891789"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 3.056
+  },
+  {
+   "rep": 2,
+   "file": "061_2891814.jpg",
+   "level": "어려움",
+   "answer": "2891814",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.475
+  },
+  {
+   "rep": 2,
+   "file": "061_2891814.jpg",
+   "level": "어려움",
+   "answer": "2891814",
+   "mode": "geo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.437
+  },
+  {
+   "rep": 2,
+   "file": "002_134204.jpg",
+   "level": "어려움",
+   "answer": "134204",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "134204"
+   ],
+   "score": [
+    0.9
+   ],
+   "sec": 3.76
+  },
+  {
+   "rep": 2,
+   "file": "002_134204.jpg",
+   "level": "어려움",
+   "answer": "134204",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "134204"
+   ],
+   "score": [
+    0.9160000000000001
+   ],
+   "sec": 3.269
+  },
+  {
+   "rep": 2,
+   "file": "003_134989.jpg",
+   "level": "어려움",
+   "answer": "134989",
+   "mode": "nogeo",
+   "decision": "NOT_FOUND",
+   "top": [],
+   "score": [],
+   "sec": 2.873
+  },
+  {
+   "rep": 2,
+   "file": "003_134989.jpg",
+   "level": "어려움",
+   "answer": "134989",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "134989"
+   ],
+   "score": [
+    0.6360000000000001
+   ],
+   "sec": 2.91
+  },
+  {
+   "rep": 2,
+   "file": "083_850991.jpg",
+   "level": "어려움",
+   "answer": "850991",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "850991"
+   ],
+   "score": [
+    0.6335403726708074
+   ],
+   "sec": 2.453
+  },
+  {
+   "rep": 2,
+   "file": "083_850991.jpg",
+   "level": "어려움",
+   "answer": "850991",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "850991",
+    "134989"
+   ],
+   "score": [
+    0.7028322981366459,
+    0.5388571428571429
+   ],
+   "sec": 2.605
+  },
+  {
+   "rep": 2,
+   "file": "087_132493.jpg",
+   "level": "어려움",
+   "answer": "132493",
+   "mode": "nogeo",
+   "decision": "CONFIRMED",
+   "top": [
+    "132493"
+   ],
+   "score": [
+    0.922962962962963
+   ],
+   "sec": 3.496
+  },
+  {
+   "rep": 2,
+   "file": "087_132493.jpg",
+   "level": "어려움",
+   "answer": "132493",
+   "mode": "geo",
+   "decision": "CONFIRMED",
+   "top": [
+    "132493"
+   ],
+   "score": [
+    0.9343703703703705
+   ],
+   "sec": 3.505
+  },
+  {
+   "rep": 2,
+   "file": "091_2875862.jpg",
+   "level": "어려움",
+   "answer": "2875862",
+   "mode": "nogeo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2350092",
+    "4149257",
+    "2891826"
+   ],
+   "score": [
+    0.9,
+    0.9,
+    0.6636363636363636
+   ],
+   "sec": 5.293
+  },
+  {
+   "rep": 2,
+   "file": "091_2875862.jpg",
+   "level": "어려움",
+   "answer": "2875862",
+   "mode": "geo",
+   "decision": "CANDIDATES",
+   "top": [
+    "2350092",
+    "4149257",
+    "2891826"
+   ],
+   "score": [
+    0.7200000000000001,
+    0.7200000000000001,
+    0.5309090909090909
+   ],
+   "sec": 5.025
+  }
+ ]
+}
