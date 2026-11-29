@@ -17,6 +17,10 @@ const Map<String, List<String>> kCourseText = {
   'hint': ['예: 오후에 바다 보고 회 먹기', 'e.g. See the sea, then raw fish', '例:午後に海を見て刺身を食べる'],
   'hintEdit': ['예: 2시간으로 줄여줘', 'e.g. Make it 2 hours', '例:2時間に短くして'],
   'finding': ['조건을 정리하고 그 시간에 운영하는 곳을 찾는 중', 'Finding places open at that time', '条件を整理し、その時間に営業している場所を探しています'],
+  // #212 기다리는 동안 단계 문구. 실제 서버 단계와 정확히 맞지 않아 퍼센트는 보이지 않는다
+  'wait.understand': ['요청을 이해하는 중', 'Understanding your request', 'ご要望を読み取っています'],
+  'wait.order': ['영업시간에 맞춰 순서를 짜는 중', 'Ordering stops by opening hours', '営業時間に合わせて順番を決めています'],
+  'wait.long': ['조금만 더 기다려 주세요', 'Almost there, please wait a moment', 'もう少しお待ちください'],
   'result': ['코스 결과', 'Your course', 'コース結果'],
   'made': ['v{0} 코스를 만들었어요 · 바뀐 곳 강조', 'Made v{0} · changes highlighted', 'v{0}を作成しました・変更箇所を強調'],
   'default': ['기본값', 'default', '基本値'],
@@ -73,6 +77,12 @@ const _weekdays = [
 ];
 
 String ct(String k, Lang l, [List<Object> args = const []]) => trIn(kCourseText, k, l, args);
+
+/// #212 기다린 시간(ms)별 문구. 코스 만들기: 이해 → 장소 찾기 → 순서 짜기 → 조금만 더
+const kWaitCreate = [(0, 'wait.understand'), (1000, 'finding'), (2500, 'wait.order'), (6000, 'wait.long')];
+
+/// 코스 수정·조건 변경: 첫 문구(editing/replan) → 순서 짜기 → 조금만 더
+List<(int, String)> waitEdit(String first) => [(0, first), (2500, 'wait.order'), (6000, 'wait.long')];
 
 String dateText(DateTime d, DateTime now, Lang l) {
   final diff = DateTime(d.year, d.month, d.day).difference(DateTime(now.year, now.month, now.day)).inDays;
