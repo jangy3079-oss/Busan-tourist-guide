@@ -87,6 +87,24 @@ public class CoursePlanner {
         return List.of();
     }
 
+    /** 코스가 없는 이유(#234): 자정을 넘김 / 출발 장소가 그 시각에 닫음 / 문 연 곳이 모자람 / 그 밖(시간이 짧음) */
+    public enum Why { MIDNIGHT, START_CLOSED, FEW_OPEN, SHORT }
+
+    /** plan 이 빈 코스를 냈을 때 같은 입력으로 이유를 고른다. 순수 함수 */
+    public Why why(IntentParser.Intent intent, List<Place> candidates, Map<String, List<int[]>> open) {
+        int start = intent.startTime().toSecondOfDay() / 60;
+        int end = start + intent.durationMin();
+        if (end >= DAY) return Why.MIDNIGHT;
+        Search s = new Search(candidates, open, List.of(), end);
+        int fit = 0;
+        for (int i = 0; i < candidates.size(); i++) {
+            if (candidates.get(i).getContentId().equals(intent.startPlaceId())
+                    && (start + s.stay[i] > end || !s.isOpen(i, start, start + s.stay[i]))) return Why.START_CLOSED;
+            if (s.fits(i, start, end)) fit++;
+        }
+        return fit < cfg.relaxedMinStops() ? Why.FEW_OPEN : Why.SHORT;
+    }
+
     /** 완화하지 않았을 때의 최소 장소 수(FR-C006) */
     public int minStops() {
         return cfg.minStops();
@@ -139,6 +157,13 @@ public class CoursePlanner {
         boolean isOpen(int i, int arrive, int depart) {
             if (spans[i] == null) return true;
             for (int[] h : spans[i]) if (h[0] <= arrive && depart <= h[1]) return true;
+            return false;
+        }
+
+        /** [from, to] 안 어딘가에 문을 연 동안 머물 수 있는가 */
+        boolean fits(int i, int from, int to) {
+            if (spans[i] == null) return from + stay[i] <= to;
+            for (int[] h : spans[i]) if (Math.max(h[0], from) + stay[i] <= Math.min(h[1], to)) return true;
             return false;
         }
 

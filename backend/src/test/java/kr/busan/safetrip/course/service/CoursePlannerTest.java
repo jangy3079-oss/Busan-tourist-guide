@@ -152,4 +152,18 @@ class CoursePlannerTest {
         assertTrue(planner.plan(intent(50, List.of(), null).withFewerStops(), cands, ALL_DAY).isEmpty()); // 2곳도 안 됨
         assertEquals(planner.plan(intent(240, List.of(), null), cands, ALL_DAY), planner.plan(intent(240, List.of(), null).withFewerStops(), cands, ALL_DAY));
     }
+
+    @Test
+    void whyNoCourse() { // #234
+        IntentParser.Intent late = new IntentParser.Intent(LocalDate.of(2026, 11, 13), LocalTime.of(23, 49), 300, null, List.of(), null, false, Optional.empty());
+        assertEquals(CoursePlanner.Why.MIDNIGHT, planner.why(late, cands, ALL_DAY));
+        // 1번만 10~12시 영업인데 14시 출발 고정
+        Map<String, List<int[]>> h = new HashMap<>(ALL_DAY);
+        h.put("1", List.of(new int[]{600, 720}));
+        assertEquals(CoursePlanner.Why.START_CLOSED, planner.why(intent(240, List.of(), "1"), cands, h));
+        // 4번(불확실)만 빼고 모두 오전에만 영업 → 14시부터는 1곳뿐
+        assertEquals(CoursePlanner.Why.FEW_OPEN, planner.why(intent(240, List.of(), null), cands, hours(List.of("1", "2", "3", "5"), 540, 720)));
+        // 다 열었는데 시간이 짧음
+        assertEquals(CoursePlanner.Why.SHORT, planner.why(intent(60, List.of(), null), cands, ALL_DAY));
+    }
 }
