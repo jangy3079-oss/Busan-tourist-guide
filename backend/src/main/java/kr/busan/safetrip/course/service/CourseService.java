@@ -125,7 +125,7 @@ public class CourseService {
         List<String> relaxed = new ArrayList<>();
         if (nextDay) relaxed.add(settings.msg(lang, "relax.nextDay"));
         List<CourseDtos.Stop> stops = search(intent, lang, relaxed, retriever::retrieve);
-        if (stops.isEmpty()) return noCourse(lang);
+        if (stops.isEmpty()) return noCourse(lang, intent, retriever::retrieve);
         return save(PiiMasker.mask(req.query()), null, 1, assumptions, relaxed, stops);
     }
 
@@ -194,14 +194,15 @@ public class CourseService {
         List<CourseDtos.Assumption> assumptions = assumptions(lang, intent, dDef, tDef, mDef, aDef);
 
         List<String> relaxed = new ArrayList<>();
-        List<CourseDtos.Stop> stops = search(intent, lang, relaxed, i -> {
+        Function<IntentParser.Intent, List<Place>> pool = i -> {
             List<Place> c = new ArrayList<>(kept);
             for (Place p : retriever.retrieve(i)) {
                 if (!excluded.contains(p.getContentId()) && c.stream().noneMatch(k -> k.getContentId().equals(p.getContentId()))) c.add(p);
             }
             return c;
-        });
-        if (stops.isEmpty()) return noCourse(lang);
+        };
+        List<CourseDtos.Stop> stops = search(intent, lang, relaxed, pool);
+        if (stops.isEmpty()) return noCourse(lang, intent, pool);
 
         Set<String> before = new HashSet<>();
         for (CourseDtos.Stop st : prev.stops()) before.add(st.contentId());
@@ -275,12 +276,16 @@ public class CourseService {
     private List<CourseDtos.Stop> plan(IntentParser.Intent intent, Function<IntentParser.Intent, List<Place>> candidates) {
         List<Place> pool = candidates.apply(intent);
         if (pool.isEmpty()) return List.of();
+        return planner.plan(intent, pool, open(pool, intent));
+    }
+
+    private Map<String, List<int[]>> open(List<Place> pool, IntentParser.Intent intent) {
         int dow = intent.visitDate().getDayOfWeek().getValue();
         Map<String, List<int[]>> open = new HashMap<>();
         for (CoursePlaceRepository.OpenSpan h : coursePlaces.hours(pool.stream().map(Place::getContentId).toList(), dow, dow == 1 ? 7 : dow - 1)) {
             open.computeIfAbsent(h.getContentId(), k -> new ArrayList<>()).add(new int[]{h.getOpenMin(), h.getCloseMin()});
         }
-        return planner.plan(intent, pool, open);
+        return open;
     }
 
     /** 새 버전 저장(질의는 마스킹 값만, NFR-C003). result 에 응답 JSON 을 넣어 수정·설명이 다시 읽는다 */
@@ -325,7 +330,7 @@ public class CourseService {
                 new CourseDtos.Assumption("visitDate", i.visitDate().toString(), dDef ? dayLabel : i.visitDate().toString(), dDef),
                 new CourseDtos.Assumption("startTime", hm, tDef && isToday ? settings.msg(lang, "now", hm) : hm, tDef),
                 new CourseDtos.Assumption("durationMin", String.valueOf(m),
-                        m % 60 == 0 ? settings.msg(lang, "hours", m / 60) : settings.msg(lang, "minutes", m), mDef),
+                        durLabel(lang, m), mDef),
                 new CourseDtos.Assumption("area", i.area() == null ? null : i.area().name(),
                         settings.msg(lang, "area." + (i.area() == null ? "ALL" : i.area().name())), aDef)));
         if (i.indoorOnly()) r.add(new CourseDtos.Assumption("indoor", "true", settings.msg(lang, "indoor"), false)); // 말했을 때만 보인다
@@ -336,9 +341,38 @@ public class CourseService {
         return notice(Status.EMERGENCY, new CourseDtos.Notice(type, settings.msg(lang, "emergency"), List.of(), List.of()));
     }
 
-    private CourseDtos.CourseResponse noCourse(Lang lang) {
-        return notice(Status.NO_COURSE, new CourseDtos.Notice(null, settings.msg(lang, "noCourse"), List.of(),
-                List.of(settings.msg(lang, "suggestLonger"), settings.msg(lang, "suggestStart"), settings.msg(lang, "suggestArea"))));
+    /**
+     * #234 왜 없는지 한 줄과 그 이유에 맞는 다음 행동. 탐색이 모든 조건을 푼 뒤에도 없었으므로 푼 상태로 이유를 고른다.
+     * ponytail: 안내는 글자만. 누르면 다시 요청하는 칩은 notice 에 조건 값이 필요해 API 변경(공용)이라 미룸
+     */
+    private CourseDtos.CourseResponse noCourse(Lang lang, IntentParser.Intent intent, Function<IntentParser.Intent, List<Place>> candidates) {
+        IntentParser.Intent all = intent.with(intent.visitDate(), intent.startTime(), intent.durationMin(), null, List.of(), intent.startPlaceId())
+                .withIndoor(false).withFewerStops();
+        List<Place> pool = candidates.apply(all);
+        CoursePlanner.Why why = pool.isEmpty() ? CoursePlanner.Why.FEW_OPEN : planner.why(all, pool, open(pool, all));
+        int startMin = intent.startTime().toSecondOfDay() / 60, dur = intent.durationMin();
+        String time = intent.startTime().format(java.time.format.DateTimeFormatter.ofPattern("HH:mm"));
+        String start = intent.startPlaceId() == null ? "" : pool.stream().filter(p -> p.getContentId().equals(intent.startPlaceId()))
+                .findFirst().map(p -> nameIn(p, lang)).orElse("");
+        String tomorrow = settings.msg(lang, "try.tomorrow", settings.intent().nextDay().startTime());
+        List<String> next = switch (why) {
+            case MIDNIGHT -> (24 * 60 - startMin) / 60 >= 1 ? List.of(tomorrow, settings.msg(lang, "try.shorter", (24 * 60 - startMin) / 60)) : List.of(tomorrow);
+            case START_CLOSED -> List.of(settings.msg(lang, "try.otherStart"), tomorrow);
+            case FEW_OPEN -> List.of(tomorrow, settings.msg(lang, "suggestStart"));
+            case SHORT -> List.of(settings.msg(lang, "try.longer", durLabel(lang, dur + 60)));
+        };
+        String reason = settings.msg(lang, "why." + why.name(), time, durLabel(lang, dur), start);
+        return notice(Status.NO_COURSE, new CourseDtos.Notice(null, settings.msg(lang, "noCourse.with", reason), List.of(), next));
+    }
+
+    private String durLabel(Lang lang, int m) {
+        return m % 60 == 0 ? settings.msg(lang, "hours", m / 60) : settings.msg(lang, "minutes", m);
+    }
+
+    /** 영·일은 "원문 (읽는 법)" — 화면의 CourseStop.nameIn 과 같은 규칙 */
+    private static String nameIn(Place p, Lang lang) {
+        String r = switch (lang) { case EN -> p.getNameEn(); case JA -> p.getNameJa(); default -> null; };
+        return r == null || r.isBlank() || r.equals(p.getName()) ? p.getName() : p.getName() + " (" + r + ")";
     }
 
     private static CourseDtos.CourseResponse notice(Status status, CourseDtos.Notice n) {
