@@ -13,7 +13,7 @@
 | 파일 | 길이 | 장면 | 보여 주는 요구사항 |
 |---|---|---|---|
 | [01-course-ja.mp4](01-course-ja.mp4) | 29초 | 일본어로 코스 요청 → 영업시간에 맞는 코스·지도·일본어 설명 → 출발 시각 칩으로 17:00 변경 | FR-C003, AC-C01 |
-| [02-photo-confirm.mp4](02-photo-confirm.mp4) | 14초 | 민락어민활어직판장 간판 → 가게 확정(현재 위치에서 29m), 원문 이름·읽는 법, 개요 AI 번역(참고) | FR-P015, AC-P06 |
+| [02-photo-confirm.mp4](02-photo-confirm.mp4) | 13초 | 민락어민활어직판장 간판 → 가게 확정(현재 위치에서 29m), 원문 이름·읽는 법, 개요 AI 번역(참고) | FR-P015, AC-P06 |
 | [02b-photo-candidates.mp4](02b-photo-candidates.mp4) | 11초 | 해운대기와집대구탕 간판 → 후보 4곳(점수·거리) 중에서 고르기 | FR-P |
 | [03-photo-to-course.mp4](03-photo-to-course.mp4) | 18초 | 민락어민활어직판장 → 「ここから出発するコース」 → 그 가게를 1번에 고정, 민락수변공원·카페 2곳 | AC-X01 |
 | [04-course-to-emergency.mp4](04-course-to-emergency.mp4) | 18초 | 코스 입력창에 「友達が倒れて息をしていません」 → 1초 안에 긴급 화면, 119 맨 위 | FR-C013, FR-E004 |
