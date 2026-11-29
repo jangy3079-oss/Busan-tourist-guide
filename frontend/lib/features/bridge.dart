@@ -63,7 +63,8 @@ void openEmergency(BuildContext context, WidgetRef ref) {
 /// ① 사진 → 코스 (FR-P015, FR-C014): 식별된 가게를 출발 장소로 채우고, 하고 싶은 것을 입력하길 기다린다(#226)
 void photoToCourse(BuildContext context, WidgetRef ref, PhotoPlace place) {
   final l = ref.read(langProvider);
-  ref.read(courseProvider.notifier).fromPlace(PlacePin(place.contentId, place.name, place.category, place.lat, place.lng), tr('bFixed', l, [place.name]));
+  final name = place.nameIn(l); // 영·일 화면은 "원문 (읽는 법)"(#232). 서버에는 contentId 만 간다
+  ref.read(courseProvider.notifier).fromPlace(PlacePin(place.contentId, name, place.category, place.lat, place.lng), tr('bFixed', l, [name]));
   context.go('/course');
 }
 
