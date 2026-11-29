@@ -4,8 +4,10 @@ import 'package:busan_safetrip/core/i18n.dart';
 import 'package:busan_safetrip/data/models/models.dart';
 import 'package:busan_safetrip/data/repositories/repositories.dart';
 import 'package:busan_safetrip/features/course/course_controller.dart';
+import 'package:busan_safetrip/features/course/course_screens.dart';
 import 'package:busan_safetrip/features/course/course_text.dart';
 import 'package:busan_safetrip/state/providers.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -145,5 +147,20 @@ void main() {
     expect(assumptionText(const CourseAssumption('area', 'null', ''), Lang.en, now), 'Gwangalli & Haeundae');
     expect(stopText(_course.stops.first, Lang.en), 'Sightseeing · 7 min walk');
     expect(stopText(const CourseStop('1', '', '', '목업 문구', 0, 0), Lang.ko), '목업 문구');
+  });
+
+  testWidgets('기다리는 동안 단계 문구가 시간에 따라 바뀐다(3개 국어, #212)', (tester) async {
+    for (final l in Lang.values) {
+      await tester.pumpWidget(MaterialApp(home: Scaffold(body: WaitSteps(kWaitCreate, l, style: const TextStyle()))));
+      expect(find.text(ct('wait.understand', l)), findsOneWidget);
+      expect(find.byType(LinearProgressIndicator), findsOneWidget);
+      await tester.pump(const Duration(milliseconds: 1250));
+      expect(find.text(ct('finding', l)), findsOneWidget);
+      await tester.pump(const Duration(milliseconds: 1500));
+      expect(find.text(ct('wait.order', l)), findsOneWidget);
+      await tester.pump(const Duration(milliseconds: 3500));
+      expect(find.text(ct('wait.long', l)), findsOneWidget);
+      await tester.pumpWidget(const SizedBox()); // 응답이 오면 사라지고 타이머도 멈춘다
+    }
   });
 }

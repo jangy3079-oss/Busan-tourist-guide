@@ -1,4 +1,5 @@
 // [코스 담당] UI-C01 코스 요청 · UI-C02 코스 결과 · UI-C03 근거 카드. 이 파일은 코스 담당만 수정한다.
+import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -50,7 +51,8 @@ class CourseRequestScreen extends ConsumerWidget {
               decoration: BoxDecoration(color: m.me ? C.blue : Colors.white, borderRadius: BorderRadius.circular(16), border: m.me ? null : Border.all(color: C.line)),
               child: Row(mainAxisSize: MainAxisSize.min, children: [
                 if (m.typing) ...[const Spin(color: C.blue), const SizedBox(width: 8)],
-                Flexible(child: Text(m.text, style: TextStyle(fontSize: 14.5, height: 1.55, color: m.me ? Colors.white : C.text))),
+                Flexible(child: m.typing ? WaitSteps(kWaitCreate, l, style: const TextStyle(fontSize: 14.5, height: 1.55, color: C.text))
+                    : Text(m.text, style: TextStyle(fontSize: 14.5, height: 1.55, color: m.me ? Colors.white : C.text))),
               ]),
             )),
           ]),
@@ -133,7 +135,8 @@ class CourseResultScreen extends ConsumerWidget {
           place: st.startPlace ?? _fixedPin(c),
           onPick: busy ? null : () async { final p = await showStartPlaceSheet(context, ref, current: st.startPlace ?? _fixedPin(c), area: c.area); if (p != null) ctrl.changeStartPlace(p); },
         ),
-        if (busy) Padding(padding: const EdgeInsets.only(top: 10), child: WaitRow(ct(st.editing ? 'editing' : 'replan', l), spinColor: C.blue)),
+        if (busy) Padding(padding: const EdgeInsets.only(top: 10), child: Row(children: [const Spin(color: C.blue), const SizedBox(width: 10),
+            Expanded(child: WaitSteps(waitEdit(st.editing ? 'editing' : 'replan'), l, style: const TextStyle(fontSize: 13.5, color: C.text3)))])),
         if (c.relaxed.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 8), child: Text(ct('relaxed', l, [c.relaxed.join(', ')]), style: const TextStyle(fontSize: 12.5, color: C.amber))), // FR-C007
         const SizedBox(height: 12),
         MapView(pins: [for (final s in c.stops) s.point], path: c.path.isEmpty ? null : c.path, route: true, showMe: false, area: c.area, height: 200),
@@ -387,4 +390,42 @@ Future<PlacePin?> showStartPlaceSheet(BuildContext context, WidgetRef ref, {Plac
           },
         ),
       ])));
+}
+
+/// #212 기다리는 동안 단계 문구를 시간에 따라 바꾸고, 끝이 정해지지 않은 진행 막대를 보인다. 응답이 오면 부모가 이 위젯을 치운다
+class WaitSteps extends StatefulWidget {
+  final List<(int, String)> steps;
+  final Lang lang;
+  final TextStyle style;
+  const WaitSteps(this.steps, this.lang, {super.key, required this.style});
+  @override
+  State<WaitSteps> createState() => _WaitStepsState();
+}
+
+class _WaitStepsState extends State<WaitSteps> {
+  static const _step = 250; // ms. 지난 시간 = 틱 수 × _step (테스트의 가짜 시계에서도 같게)
+  int _ms = 0;
+  late final Timer _tick = Timer.periodic(const Duration(milliseconds: _step), (_) => setState(() => _ms += _step));
+
+  @override
+  void initState() {
+    super.initState();
+    _tick;
+  }
+
+  @override
+  void dispose() {
+    _tick.cancel();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final key = widget.steps.lastWhere((s) => s.$1 <= _ms).$2;
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+      Text(ct(key, widget.lang), style: widget.style),
+      const SizedBox(height: 6),
+      const ClipRRect(borderRadius: BorderRadius.all(Radius.circular(2)), child: LinearProgressIndicator(minHeight: 3, color: C.blue, backgroundColor: C.blueT)),
+    ]);
+  }
 }
